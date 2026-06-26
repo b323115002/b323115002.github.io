@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="莊昕翰 HsinHan Chuang 的個人電子名片網站">
+  <title>莊昕翰 HsinHan Chuang | 電子名片</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="HsinHan Chuang home">
+      <span class="brand-mark">HC</span>
+      <span data-i18n="navBrand">莊昕翰</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#journey" data-i18n="navJourney">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡我</a>
+    </nav>
+    <div class="header-actions" aria-label="Display controls">
+      <button class="pill-button" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">臨床藥學新生 / Taipei-based learner</p>
+        <h1 class="reveal">
+          <span data-i18n="heroName">莊昕翰</span>
+          <span>HsinHan Chuang</span>
+        </h1>
+        <p class="hero-intro reveal" data-i18n="heroIntro">我是台北醫學大學藥學系臨床藥學組的大一生，喜歡把閱讀與旅行中的觀察，轉化成更貼近人的醫療想像。</p>
+        <div class="hero-actions reveal">
+          <a class="primary-link" href="#contact" data-i18n="heroCta">取得聯繫</a>
+          <a class="secondary-link" href="#journey" data-i18n="heroSecondary">查看事蹟</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-frame">
+          <img
+            alt="藍色科技風格的莊昕翰虛擬個人肖像"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 1100'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='52%25' cy='22%25' r='80%25'%3E%3Cstop offset='0%25' stop-color='%236de6ff'/%3E%3Cstop offset='45%25' stop-color='%230077ed'/%3E%3Cstop offset='100%25' stop-color='%23030a1c'/%3E%3C/radialGradient%3E%3ClinearGradient id='coat' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%23f7fbff'/%3E%3Cstop offset='1' stop-color='%2399b8d7'/%3E%3C/linearGradient%3E%3Cfilter id='soft'%3E%3CfeGaussianBlur stdDeviation='18'/%3E%3C/filter%3E%3C/defs%3E%3Crect width='900' height='1100' rx='84' fill='url(%23bg)'/%3E%3Ccircle cx='210' cy='180' r='125' fill='%23ffffff' opacity='.12' filter='url(%23soft)'/%3E%3Ccircle cx='720' cy='280' r='175' fill='%2300d4ff' opacity='.2' filter='url(%23soft)'/%3E%3Cg opacity='.42' fill='none' stroke='%23d9f4ff' stroke-width='3'%3E%3Cpath d='M92 745c142-84 248-100 370-50 116 47 207 26 342-70'/%3E%3Cpath d='M95 815c145-74 256-86 377-31 104 47 196 26 334-62'/%3E%3C/g%3E%3Cg transform='translate(205 185)'%3E%3Cellipse cx='247' cy='650' rx='278' ry='190' fill='%23001642' opacity='.34'/%3E%3Cpath d='M94 668c26-172 79-269 155-305h93c83 42 134 142 158 305z' fill='url(%23coat)'/%3E%3Cpath d='M151 669c20-106 48-179 86-221l59 96 63-96c42 45 69 117 85 221z' fill='%230b1b33' opacity='.9'/%3E%3Cpath d='M262 382h75l-38 150z' fill='%23e5edf8'/%3E%3Ccircle cx='295' cy='235' r='135' fill='%23f4c7a8'/%3E%3Cpath d='M173 230c9-109 69-168 168-162 74 4 128 47 147 124-51-25-99-35-144-29-62 8-119 31-171 67z' fill='%23101a2f'/%3E%3Cpath d='M201 254c16 98 58 145 126 142 63-3 103-46 121-129' fill='none' stroke='%23c58f77' stroke-width='9' stroke-linecap='round' opacity='.35'/%3E%3Cellipse cx='248' cy='240' rx='11' ry='15' fill='%23131b2b'/%3E%3Cellipse cx='346' cy='240' rx='11' ry='15' fill='%23131b2b'/%3E%3Cpath d='M266 306c29 21 61 21 94 0' fill='none' stroke='%23855f52' stroke-width='9' stroke-linecap='round'/%3E%3Cpath d='M192 401c74 68 148 69 220 0' fill='%23f4c7a8'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.88'%3E%3Ccircle cx='118' cy='590' r='5'/%3E%3Ccircle cx='748' cy='166' r='4'/%3E%3Ccircle cx='790' cy='785' r='6'/%3E%3Ccircle cx='181' cy='925' r='4'/%3E%3C/g%3E%3C/svg%3E">
+        </div>
+        <div class="orbit-chip chip-one">Clinical Pharmacy</div>
+        <div class="orbit-chip chip-two" data-i18n="chipReading">閱讀</div>
+        <div class="orbit-chip chip-three" data-i18n="chipTravel">旅行</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">把知識讀進生活，也把生活帶回學習。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="feature-card reveal">
+          <span class="card-number">01</span>
+          <h3 data-i18n="aboutCard1Title">臨床藥學的起點</h3>
+          <p data-i18n="aboutCard1Text">目前就讀台北醫學大學藥學系臨床藥學組一年級，對藥物治療、病人溝通與醫療決策特別有興趣。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="card-number">02</span>
+          <h3 data-i18n="aboutCard2Title">閱讀型探索者</h3>
+          <p data-i18n="aboutCard2Text">每月固定整理讀書筆記，主題橫跨醫療人文、心理學、科普與城市書寫，練習把複雜概念說得清楚。</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="card-number">03</span>
+          <h3 data-i18n="aboutCard3Title">旅行中的觀察</h3>
+          <p data-i18n="aboutCard3Text">喜歡用步行認識城市，記錄不同地方的藥局、社區照護與公共空間，累積未來服務病人的敏感度。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stats-band">
+      <div class="stat reveal">
+        <strong data-count="38">0</strong>
+        <span data-i18n="statBooks">本年度閱讀書籍</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="12">0</strong>
+        <span data-i18n="statCities">旅行觀察城市</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="6">0</strong>
+        <span data-i18n="statProjects">校園參與計畫</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="120">0</strong>
+        <span data-i18n="statHours">志工與服務時數</span>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="journeyEyebrow">Milestones</p>
+        <h2 data-i18n="journeyTitle">事蹟與正在成形的軌跡</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <time>2026</time>
+          <h3 data-i18n="mile1Title">新生臨床藥學學習社群發起人</h3>
+          <p data-i18n="mile1Text">邀請同學以案例討論方式閱讀基礎藥理與臨床情境，每週產出一份共筆與重點摘要。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2025</time>
+          <h3 data-i18n="mile2Title">社區藥局觀察計畫</h3>
+          <p data-i18n="mile2Text">以假想研究形式走訪台北 8 間社區藥局，整理民眾諮詢動線、慢箋領藥經驗與衛教溝通方式。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2025</time>
+          <h3 data-i18n="mile3Title">醫療人文讀書會紀錄者</h3>
+          <p data-i18n="mile3Text">負責每月讀書會視覺摘要，將醫病關係、敘事醫學與同理溝通整理成可分享的筆記。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2024</time>
+          <h3 data-i18n="mile4Title">校園健康推廣志工</h3>
+          <p data-i18n="mile4Text">協助血壓量測、用藥安全宣導與健康問卷整理，練習以清楚、溫和的方式和不同年齡層互動。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section focus-section">
+      <div class="focus-copy reveal">
+        <p class="eyebrow" data-i18n="focusEyebrow">Interests</p>
+        <h2 data-i18n="focusTitle">三個讓我持續前進的關鍵字</h2>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card reveal">
+          <h3 data-i18n="focus1Title">藥物安全</h3>
+          <p data-i18n="focus1Text">關注高齡用藥、藥物交互作用與清楚標示，期待未來能讓病人更安心地理解自己的治療。</p>
+        </article>
+        <article class="focus-card reveal">
+          <h3 data-i18n="focus2Title">醫療溝通</h3>
+          <p data-i18n="focus2Text">相信好的藥師不只回答問題，也能協助病人說出真正擔心的事。</p>
+        </article>
+        <article class="focus-card reveal">
+          <h3 data-i18n="focus3Title">城市與照護</h3>
+          <p data-i18n="focus3Text">從旅行觀察社區如何支撐健康，包含步行便利性、藥局密度與公共資訊設計。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">一起聊聊學習、旅行，或未來的醫療想像。</h2>
+          <p data-i18n="contactText">歡迎透過電話或 Instagram 找到我。這是一份使用虛擬內容填充的個人電子名片範例。</p>
+        </div>
+        <div class="contact-links">
+          <a href="tel:0987654321">
+            <span data-i18n="phoneLabel">電話</span>
+            <strong>0987654321</strong>
+          </a>
+          <a href="https://www.instagram.com/abcdefg" target="_blank" rel="noreferrer">
+            <span>Instagram</span>
+            <strong>@abcdefg</strong>
+          </a>
+          <a href="mailto:hsinhan.chuang@example.com">
+            <span>Email</span>
+            <strong>hsinhan.chuang@example.com</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footerText">© 2026 莊昕翰 HsinHan Chuang. 個人電子名片示範網站。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
